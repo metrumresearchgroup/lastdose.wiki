@@ -1,5 +1,5 @@
 #' ---
-#' title: What's new in v0.3.0
+#' title: ""
 #' author: Kyle Baron
 #' output: github_document
 #' ---
